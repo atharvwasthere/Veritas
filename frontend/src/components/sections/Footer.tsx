@@ -29,7 +29,12 @@ export function Footer() {
       </div>
       <div className="border-t border-canvas/10 relative">
         <div className="mx-auto max-w-page px-10 py-6 flex items-center justify-between text-body-sm text-canvas/50">
-          <span>© 2026 Veritas</span>
+          <span>
+            © 2026 Veritas · Built by{" "}
+            <a href="https://atharvsingh.me/" rel="author" className="text-canvas/80 hover:text-canvas">
+              Atharv Singh
+            </a>
+          </span>
           <span className="font-mono">v0.1.0</span>
         </div>
       </div>
